@@ -1,0 +1,19 @@
+# NIRVYTH Requirements Specification
+# Hackathon: Agents that act. Systems that answer. (Student Chakra)
+# ==============================================================================
+# EVALUATION & PROTOTYPE DEMO:
+# Built with 100% Python 3.8+ Standard Library!
+# Zero third-party pip dependencies needed to run the interactive decision harness.
+#
+# Simply execute:
+#   python run_app.py
+# ==============================================================================
+# FULL PRODUCTION ACCELERATION (Jetson AGX Orin / RTX Workstation):
+# The following optional libraries enable hardware-accelerated video streaming:
+#
+# opencv-python>=4.8.0
+# numpy>=1.23.0
+# torch>=2.1.0
+# torchvision>=0.16.0
+# ultralytics>=8.3.0
+# pymavlink>=2.4.37

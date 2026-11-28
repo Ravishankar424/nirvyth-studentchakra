@@ -1,0 +1,65 @@
+[
+  {
+    "incident_id": "INC-2027-0891",
+    "timestamp": "2027-02-18T14:32:01+05:30",
+    "type": "STAMPEDE_CHOKE_ALERT",
+    "severity": "CRITICAL",
+    "description": "Crowd density reached 4.82 persons/m2 at Pontoon Bridge 3 Corridor. 14.5s advance early-warning siren triggered.",
+    "target_metric": "Crowd Density: 4.82 p/m2 (Threshold: 4.5)",
+    "coordinates": {
+      "lat": 25.4282,
+      "lon": 81.8845
+    },
+    "drone_id": "UAV-GARUDA-01",
+    "altitude_m": 35.0,
+    "dispatch_assigned_to": "UP112-PRV-4102",
+    "assigned_callsign": "Garuda 1 (Sangam Ghat Quick Reaction PRV)",
+    "officer": "Insp. R. Verma",
+    "estimated_eta": "45s",
+    "dispatch_status": "UNIT_EN_ROUTE",
+    "dpdp_masking_applied": true,
+    "bsa_2023_sha256": "8f4e2b19a0d3e58c971624fae0176495b281c7694380d52e1f409581aefd3902"
+  },
+  {
+    "incident_id": "INC-2027-0892",
+    "timestamp": "2027-02-18T14:38:15+05:30",
+    "type": "VIOLENCE_SCUFFLE_DETECTED",
+    "severity": "HIGH",
+    "description": "Spatio-temporal motion divergence (88% confidence) detected near Transit Hub Interchange.",
+    "target_metric": "Optical Flow Divergence: 0.88",
+    "coordinates": {
+      "lat": 25.4310,
+      "lon": 81.8890
+    },
+    "drone_id": "UAV-GARUDA-01",
+    "altitude_m": 34.5,
+    "dispatch_assigned_to": "UP112-PRV-4130",
+    "assigned_callsign": "Vajra 9 (Transit Hub Standby PRV)",
+    "officer": "Insp. M. Joshi",
+    "estimated_eta": "1m 15s",
+    "dispatch_status": "INVESTIGATION_DIRECTED",
+    "dpdp_masking_applied": true,
+    "bsa_2023_sha256": "3a7c88d1e024b45f903716a529188d01e479bc1264c8d50f83917a25619cd302"
+  },
+  {
+    "incident_id": "INC-2027-0893",
+    "timestamp": "2027-02-18T14:44:50+05:30",
+    "type": "WATCHLIST_SUSPECT_CONFIRMED",
+    "severity": "CRITICAL",
+    "description": "Oblique ArcFace match (91.2% cosine similarity) for wanted criminal Vikram Singh (W-UP-PRG-2027-4410). Non-watchlist bystanders blurred.",
+    "target_metric": "ArcFace Similarity: 0.912",
+    "coordinates": {
+      "lat": 25.4295,
+      "lon": 81.8820
+    },
+    "drone_id": "UAV-GARUDA-01",
+    "altitude_m": 35.2,
+    "dispatch_assigned_to": "UP112-PRV-4115",
+    "assigned_callsign": "Cheetah 4 (Pontoon Bridge 3 Interceptor PRV)",
+    "officer": "SI K. Sengar",
+    "estimated_eta": "55s",
+    "dispatch_status": "TACTICAL_INTERCEPT_INITIATED",
+    "dpdp_masking_applied": true,
+    "bsa_2023_sha256": "7c1e5924fa68b209d04581ea345b89c7210e3401765ad89f4b10294e77da1204"
+  }
+]

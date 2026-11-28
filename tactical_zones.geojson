@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "project": "NIRVYTH (Fearless Sentinel)",
+    "hackathon": "AFTERHOURS.exe 2027 (HackIndia)",
+    "deployment_sector": "Maha Kumbh Prayagraj & Transit Corridors",
+    "agency": "UP Police Dial 112 & UP IT Department"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "ZONE_RED_01",
+        "name": "High-Density Ghat Corridor (Sangam Sector 4 - Prayagraj Maha Kumbh)",
+        "risk_tier": "CRITICAL_RED",
+        "color": "#ef4444",
+        "max_allowed_density": 2.0,
+        "intrusion_alarm": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [81.8820, 25.4265],
+            [81.8865, 25.4265],
+            [81.8865, 25.4295],
+            [81.8820, 25.4295],
+            [81.8820, 25.4265]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "ZONE_AMBER_02",
+        "name": "Pilgrim Choke Point - Pontoon Bridge 3 & Transit Corridor",
+        "risk_tier": "CROWD_WATCH_AMBER",
+        "color": "#f59e0b",
+        "max_allowed_density": 3.0,
+        "stampede_siren_threshold": 4.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [81.8800, 25.4300],
+            [81.8840, 25.4300],
+            [81.8840, 25.4325],
+            [81.8800, 25.4325],
+            [81.8800, 25.4300]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "ZONE_GREEN_03",
+        "name": "Designated Medical Evacuation & UP 112 Command Post (Sector 1)",
+        "risk_tier": "SAFE_HAVEN_GREEN",
+        "color": "#10b981",
+        "max_allowed_density": 5.0,
+        "emergency_egress_corridor": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [81.8870, 25.4245],
+            [81.8910, 25.4245],
+            [81.8910, 25.4270],
+            [81.8870, 25.4270],
+            [81.8870, 25.4245]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+==============================================================================
+NIRVYTH (Fearless Sentinel) - QUICK START & EVALUATION GUIDE
+Student Chakra Hackathon: "Agents that act. Systems that answer."
+==============================================================================
+
+Team: NIRVYTH
+Creator & Lead: Ravishankar Kushwaha (rs6816635@gmail.com)
+
+------------------------------------------------------------------------------
+HOW TO RUN THE INTERACTIVE DECISION HARNESS
+------------------------------------------------------------------------------
+
+NIRVYTH is built using 100% Python Standard Library!
+Zero third-party pip dependencies required for the evaluation demo.
+
+METHOD 1 (Windows 1-Click):
+  1. Open the "Source_Code" folder.
+  2. Double-click "run_nirvyth.bat".
+  3. The interactive harness will open in your browser at:
+     http://127.0.0.1:8080
+
+METHOD 2 (Cross-Platform Command Line):
+  1. Open Terminal or PowerShell.
+  2. cd Source_Code
+  3. python run_app.py
+  4. Navigate to: http://127.0.0.1:8080
+
+------------------------------------------------------------------------------
+EVALUATING THE HARNESS (WHAT JUDGES SHOULD TEST)
+------------------------------------------------------------------------------
+  1. CONFIDENCE GATING & HUMAN ESCALATION:
+     Click "Simulate Ambiguous Scuffle (Conf 0.76 -> Escalate)".
+     Notice how automated dispatch immediately pauses because confidence
+     falls in the ambiguous band [0.70, 0.90).
+     The UI raises a yellow "HUMAN ESCALATION GATE" banner.
+     Click "APPROVE DISPATCH" to authorize with commander token.
+
+  2. BOUNDED AUTONOMOUS ACTION:
+     Click "Simulate Critical Choke (Conf 0.94 -> Act)".
+     Notice how confidence >= 0.90 passes the gate, auto-dispatches the
+     nearest UP Police Dial 112 PRV vehicle, and emits an explicit side effect.
+
+  3. 60-SECOND ACTION REVERSIBILITY (ROLLBACK):
+     After dispatch, notice the red "REVERT DISPATCH (RECALL PRV)" button.
+     Click it to abort dispatch, command the patrol car to stand down, and
+     inspect the rollback block committed to the cryptographic ledger.
+
+  4. DELIBERATIVE SITREP (LLM WORKER):
+     Inspect the right panel to read the natural language tactical situation
+     report and the officer MDT dispatch orders.
+
+  5. EVIDENCE LEDGER INTEGRITY AUDIT:
+     Click "Verify Chain" in the top right corner to execute an automated
+     cryptographic audit of all SHA-256 historical block seals.
+==============================================================================
